@@ -1,8 +1,8 @@
 # Funniest 3 AM Trading Bot Status Line
 
-![make.fun](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205.svg)
-![rank](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/khaliefk/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/rank.svg)
-![reward](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/khaliefk/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/reward.svg)
+[![make.fun](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205.svg)](https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
+[![rank](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/khaliefk/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
+[![reward](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/khaliefk/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
 
 Bounty: https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205
 
